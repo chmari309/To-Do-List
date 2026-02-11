@@ -1,0 +1,80 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f4f4f9;
+    display: flex;
+    justify-content: center;
+    padding-top: 50px;
+}
+
+.todo-container {
+    background: white;
+    width: 400px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.input-section {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+input {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    outline: none;
+}
+
+button {
+    padding: 10px;
+    background: #28a745;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+ul { list-style: none; padding: 0; }
+
+li {
+    background: #fff;
+    border-bottom: 1px solid #eee;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    align-items: center;
+}
+
+/* Edit aur Delete buttons ko ek line mein rakhne ke liye */
+.actions {
+    display: flex;
+    gap: 8px;
+}
+
+.completed {
+    text-decoration: line-through;
+    color: gray;
+}
+
+/* Naya Edit Button Style */
+.edit-btn {
+    background: #ffc107; /* Yellow color */
+    color: black;
+    padding: 5px 10px;
+    font-size: 12px;
+}
+
+/* Delete Button Style */
+.delete-btn {
+    background: #dc3545; /* Red color */
+    padding: 5px 10px;
+    font-size: 12px;
+}
